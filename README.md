@@ -2,6 +2,7 @@
 
 Welcome to the Final implementation of our Sobel Filter:
 Here is what you need to know:
+    
     Four files are provided:
         CMakeLists.txt: the primary build file which is used to construct the executables
         cpu.cpp: File housing our persistent threads implementation
