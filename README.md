@@ -27,6 +27,8 @@ Here is what you need to know:
           If you would like to make any changes you must run in the main directory:
               - cmake --build ./build
           This will update the executables with your changes
+
+It is assumed the video file should already been obtained by the user
           
     
         
