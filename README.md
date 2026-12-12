@@ -1,6 +1,6 @@
 # CPE_4420
 
-Welcome to the Final implementation of our Sobel Filter:\
+Welcome to the Final implementation of our Sobel Filter: 
 
 Here is what you need to know:
     
